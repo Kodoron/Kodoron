@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Scratch 3.0 Toolbox Styling */
+.blocklyToolboxDiv {
+  background-color: #ffffff !important;
+  border-right: 1px solid #e2e8f0 !important;
+  padding: 8px 4px !important;
+}
+
+.blocklyTreeRow {
+  height: 40px !important;
+  line-height: 40px !important;
+  padding: 0 10px !important;
+  margin-bottom: 4px !important;
+  border-radius: 8px !important;
+  cursor: pointer !important;
+}
+
+.blocklyTreeLabel {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  color: #334155 !important;
+}
+
+.blocklyFlyoutBackground {
+  fill: #f8fafc !important;
+  fill-opacity: 0.96 !important;
+}

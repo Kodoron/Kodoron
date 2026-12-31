@@ -1,0 +1,70 @@
+name: バグ報告
+description: 変換結果がおかしい、実行できないなどの不具合を報告する
+title: "[バグ] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        報告ありがとうございます。APIキー・パスワードなどの秘密情報は書かないでください。
+        脆弱性の場合は公開Issueに書かず、SECURITY.md の手順に従ってください。
+  - type: dropdown
+    id: target
+    attributes:
+      label: 対象
+      description: どちらで起きましたか？
+      options:
+        - 本体（scratch-gui）
+        - 試作版（ルート）
+        - 生成したコード
+        - その他
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: 言語
+      description: 変換パネルで選んでいた言語
+      options:
+        - Python
+        - JavaScript
+        - TypeScript
+        - HTML・CSS
+        - C・C++
+        - 言語によらない
+    validations:
+      required: true
+  - type: textarea
+    id: blocks
+    attributes:
+      label: 使ったブロック
+      description: 再現するブロックの組み合わせを書いてください（スクリーンショットでも可）
+      placeholder: 例）緑の旗が押されたとき → 10歩動かす → 「こんにちは」と言う
+    validations:
+      required: true
+  - type: textarea
+    id: generated-code
+    attributes:
+      label: 生成されたコード
+      description: パネルに表示されたコードを貼ってください（秘密情報が含まれる場合は伏せてください）
+      render: text
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待した動き
+      description: 本来どう動くはずでしたか？
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 実際の動き
+      description: 実際にはどうなりましたか？ エラーメッセージがあればそのまま貼ってください
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 環境
+      description: ブラウザ名とバージョン、OSなど
+      placeholder: 例）Chrome 143 / Windows 11

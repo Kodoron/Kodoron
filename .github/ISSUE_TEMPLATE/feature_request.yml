@@ -1,0 +1,42 @@
+name: 機能要望
+description: 対応してほしいブロックや、新しい機能の提案
+title: "[要望] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提案ありがとうございます。APIキー・パスワードなどの秘密情報は書かないでください。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 要望の種類
+      options:
+        - 変換対応ブロックの追加
+        - 生成コードの改善
+        - パネル（UI）の改善
+        - ドキュメント
+        - その他
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 要望の内容
+      description: 何ができるようになってほしいですか？ 対応してほしいブロックの場合はブロック名を書いてください
+      placeholder: 例）「○○の色に触れた」ブロックを変換できるようにしてほしい
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 理由・使い道
+      description: どんな場面で役立ちますか？ 学習のどんな助けになりますか？
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 生成コードのイメージ（任意）
+      description: 各言語でどう変換されるとよいか、イメージがあれば書いてください
+      render: text
