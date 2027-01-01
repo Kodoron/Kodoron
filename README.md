@@ -172,3 +172,7 @@ npm run lint
 2027-01-01 00:00 (JST) にGitHubリポジトリとして公開予定。
 
 リリース前の確認項目は [docs/RELEASE_CHECKLIST.md](docs/RELEASE_CHECKLIST.md) にまとめています。変更履歴は [CHANGELOG.md](CHANGELOG.md) を見てください。
+
+## ドキュメント & Special Thanks
+- [拡張機能テンプレート (EXTENSION_TEMPLATE.md)](docs/EXTENSION_TEMPLATE.md)
+- [Special Thanks & Credits (SPECIAL_THANKS.md)](docs/SPECIAL_THANKS.md)
