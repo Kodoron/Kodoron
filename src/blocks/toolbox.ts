@@ -1,4 +1,14 @@
 import * as Blockly from 'blockly';
+import kodoronLogo from '../assets/kodoron-logo.png';
+
+export const myExtension = {
+  name: 'My Extension',
+  extensionId: 'myext',
+  iconURL: kodoronLogo,
+  description: 'Hello from MyExtと表示するだけの拡張機能です。ブロックを置くだけで使えます。',
+  collaborator: 'Kodoron',
+  featured: true,
+};
 
 let customBlocksRegistered = false;
 

@@ -8,9 +8,10 @@ import {
   Code2,
   Terminal,
   Globe,
-  Sparkles,
   Loader2,
 } from 'lucide-react';
+import kodoronIcon from './assets/kodoron-icon.png';
+import kodoronLogo from './assets/kodoron-logo.png';
 import { BlocklyWorkspace } from './components/BlocklyWorkspace';
 import { generateCode } from './generators';
 import { executeCode, type ExecutionResult } from './engine/executor';
@@ -84,15 +85,11 @@ export function App() {
       <header className="flex items-center justify-between px-4 py-2 bg-[#4C97FF] text-white shrink-0 gap-3 flex-wrap shadow-sm">
         <div className="flex items-center gap-3">
           <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-lg bg-white/20 flex items-center justify-center">
-              <Sparkles className="w-4 h-4 text-white" />
-            </div>
-            <div>
-              <span className="font-extrabold text-base tracking-tight text-white">kodoron.com</span>
-              <span className="hidden sm:inline-block ml-2 text-xs text-white/85 font-medium">
-                Scratch × マルチ言語プログラミング
-              </span>
-            </div>
+            <img src={kodoronIcon} alt="" className="w-9 h-9 rounded-lg bg-white object-contain p-0.5" />
+            <img src={kodoronLogo} alt="Kodoron" className="h-8 w-auto" />
+            <span className="hidden sm:inline-block text-xs text-white/85 font-medium">
+              Scratch × マルチ言語プログラミング
+            </span>
           </div>
         </div>
 
