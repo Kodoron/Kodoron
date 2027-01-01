@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280">
+  <defs>
+    <style>
+      .purple-frame {
+        fill: none;
+        stroke: #9A4DFF;
+        stroke-width: 58;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+      }
+      .white-letter {
+        fill: none;
+        stroke: #FFFFFF;
+        stroke-width: 22;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+      }
+    </style>
+  </defs>
+
+  
+  <g class="purple-frame">
+    
+    <g transform="translate(95, 140) rotate(-5) translate(-95, -140)">
+      <path d="M 72 68 L 70 208" />
+      <path d="M 52 70 L 92 66" />
+      <path d="M 50 210 L 92 206" />
+      <path d="M 142 72 L 74 142" />
+      <path d="M 122 68 L 160 76" />
+      <path d="M 96 124 L 152 202" />
+      <path d="M 134 204 L 170 198" />
+    </g>
+
+    
+    <g transform="translate(230, 152) rotate(4) translate(-230, -152)">
+      <ellipse cx="230" cy="152" rx="40" ry="52" />
+    </g>
+
+    
+    <g transform="translate(352, 136) rotate(-3) translate(-352, -136)">
+      <path d="M 384 64 L 386 208" />
+      <path d="M 364 66 L 402 62" />
+      <path d="M 368 208 L 408 206" />
+      <path d="M 384 128 C 360 100 314 114 316 158 C 318 198 360 212 384 186" />
+    </g>
+
+    
+    <g transform="translate(486, 150) rotate(-5) translate(-486, -150)">
+      <ellipse cx="486" cy="150" rx="40" ry="52" />
+    </g>
+
+    
+    <g transform="translate(604, 154) rotate(5) translate(-604, -154)">
+      <path d="M 578 104 L 580 206" />
+      <path d="M 560 106 L 594 102" />
+      <path d="M 560 208 L 600 204" />
+      <path d="M 580 138 C 594 102 628 96 644 114" />
+    </g>
+
+    
+    <g transform="translate(718, 150) rotate(3) translate(-718, -150)">
+      <ellipse cx="718" cy="150" rx="40" ry="52" />
+    </g>
+
+    
+    <g transform="translate(848, 150) rotate(-3) translate(-848, -150)">
+      <path d="M 806 106 L 808 206" />
+      <path d="M 788 108 L 822 104" />
+      <path d="M 788 208 L 824 206" />
+      <path d="M 808 134 C 824 98 880 98 884 138 L 886 204" />
+      <path d="M 866 206 L 902 204" />
+    </g>
+  </g>
+
+  
+  <g class="white-letter">
+    
+    <g transform="translate(95, 140) rotate(-5) translate(-95, -140)">
+      <path d="M 72 68 L 70 208" />
+      <path d="M 52 70 L 92 66" />
+      <path d="M 50 210 L 92 206" />
+      <path d="M 142 72 L 74 142" />
+      <path d="M 122 68 L 160 76" />
+      <path d="M 96 124 L 152 202" />
+      <path d="M 134 204 L 170 198" />
+    </g>
+
+    
+    <g transform="translate(230, 152) rotate(4) translate(-230, -152)">
+      <ellipse cx="230" cy="152" rx="40" ry="52" />
+    </g>
+
+    
+    <g transform="translate(352, 136) rotate(-3) translate(-352, -136)">
+      <path d="M 384 64 L 386 208" />
+      <path d="M 364 66 L 402 62" />
+      <path d="M 368 208 L 408 206" />
+      <path d="M 384 128 C 360 100 314 114 316 158 C 318 198 360 212 384 186" />
+    </g>
+
+    
+    <g transform="translate(486, 150) rotate(-5) translate(-486, -150)">
+      <ellipse cx="486" cy="150" rx="40" ry="52" />
+    </g>
+
+    
+    <g transform="translate(604, 154) rotate(5) translate(-604, -154)">
+      <path d="M 578 104 L 580 206" />
+      <path d="M 560 106 L 594 102" />
+      <path d="M 560 208 L 600 204" />
+      <path d="M 580 138 C 594 102 628 96 644 114" />
+    </g>
+
+    
+    <g transform="translate(718, 150) rotate(3) translate(-718, -150)">
+      <ellipse cx="718" cy="150" rx="40" ry="52" />
+    </g>
+
+    
+    <g transform="translate(848, 150) rotate(-3) translate(-848, -150)">
+      <path d="M 806 106 L 808 206" />
+      <path d="M 788 108 L 822 104" />
+      <path d="M 788 208 L 824 206" />
+      <path d="M 808 134 C 824 98 880 98 884 138 L 886 204" />
+      <path d="M 866 206 L 902 204" />
+    </g>
+  </g>
+</svg>

@@ -1,4 +1,6 @@
-# KODORON (kodoron.com)
+<p>
+  <img src="docs/kodoron.svg" alt="KODORON (kodoron.com)" height="52" />
+</p>
 
 Scratchのブロックを置くと、Python / JavaScript / TypeScript / HTML・CSS / C・C++ のコードに自動変換される、マルチ言語プログラミング学習エディタです。
 
